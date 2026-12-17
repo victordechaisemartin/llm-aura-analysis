@@ -1,0 +1,10 @@
+study_start: 2025-01-01
+seed: 42
+sample_cap_per_lab_week: 150
+damping_constant: 20
+spending_cap_usd_per_run: 20
+gates:
+  kappa_min: 0.70
+  weighted_f1_min: 0.75
+  name_swap_delta_max: 0.05
+  gate_b_median_aura_comments_per_week: 30

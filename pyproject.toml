@@ -1,0 +1,38 @@
+[project]
+name = "llm-aura-analysis"
+version = "0.0.0"
+description = "Measure how developers perceive each AI lab (its \"aura\") from Hacker News comments, and test whether aura leads OpenRouter API usage."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx",
+    "tenacity",
+    "pydantic",
+    "pyyaml",
+    "python-dotenv",
+    "pandas",
+    "pyarrow",
+    "duckdb",
+    "openpyxl",
+    "scikit-learn",
+    "anthropic",
+    "openai",
+    "mistralai",
+    "pyfixest",
+    "streamlit",
+    "altair",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+    "respx",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

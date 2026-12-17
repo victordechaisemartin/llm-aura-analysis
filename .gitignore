@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# data: ignore everything except the public subfolder
+data/*
+!data/public/
+!data/public/.gitkeep
+
+# hand-labelling sheets and private gold data
+gold/*.xlsx
+gold/private/

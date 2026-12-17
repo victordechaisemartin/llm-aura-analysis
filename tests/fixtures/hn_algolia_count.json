@@ -1,0 +1,10 @@
+{
+  "hits": [],
+  "nbHits": 42,
+  "page": 0,
+  "nbPages": 42,
+  "hitsPerPage": 1,
+  "processingTimeMS": 3,
+  "query": "Claude",
+  "params": "query=Claude&tags=comment"
+}

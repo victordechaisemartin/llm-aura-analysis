@@ -1,0 +1,37 @@
+{
+  "hits": [
+    {
+      "objectID": "40000001",
+      "story_id": 39999900,
+      "story_title": "Claude Opus 5 is out",
+      "comment_text": "<p>I love <i>Claude</i> &mdash; it's great for writing!</p>",
+      "author": "alice",
+      "created_at": "2025-01-06T10:00:00Z",
+      "created_at_i": 1736157600
+    },
+    {
+      "objectID": "40000002",
+      "story_id": 39999900,
+      "story_title": "Claude Opus 5 is out",
+      "comment_text": "<p>I prefer ChatGPT for code.</p>",
+      "author": "bob",
+      "created_at": "2025-01-06T10:05:00Z",
+      "created_at_i": 1736157900
+    },
+    {
+      "objectID": "40000003",
+      "story_id": 39999800,
+      "story_title": "The Opus audio codec",
+      "comment_text": "<p>Opus codec is used in WebRTC &amp; Discord.</p>",
+      "author": "carol",
+      "created_at": "2025-01-07T08:00:00Z",
+      "created_at_i": 1736236800
+    }
+  ],
+  "nbHits": 3,
+  "page": 0,
+  "nbPages": 1,
+  "hitsPerPage": 1000,
+  "processingTimeMS": 7,
+  "query": "Claude"
+}

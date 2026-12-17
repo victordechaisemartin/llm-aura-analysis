@@ -1,0 +1,16 @@
+topics:
+  communication:
+    covers: Clear changelogs, honest incident reports, tone of announcements.
+    in_aura: true
+  trust:
+    covers: Ethics, privacy, kept promises.
+    in_aura: true
+  enthusiasm:
+    covers: Loyalty, excitement, pride in using the lab's products.
+    in_aura: true
+  capability:
+    covers: Coding quality, reasoning, speed.
+    in_aura: false
+  price_limits:
+    covers: Cost, rate limits, plan changes.
+    in_aura: false

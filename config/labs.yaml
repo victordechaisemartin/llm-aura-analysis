@@ -1,0 +1,90 @@
+# Alias patterns are case-sensitive and matched with word boundaries, per docs/SPEC.md §2.
+# `patterns_require_ai_context` only match when an AI-context word (AI, LLM, model,
+# Anthropic, Claude) also appears in the comment or story title. Spec rule for bare
+# Sonnet / Opus / Haiku; the same mechanism filters other short bare names.
+
+labs:
+  openai:
+    display_name: OpenAI
+    openrouter_prefix: openai/
+    fred_series: RAMPAIOPENAI
+    links:
+      blog: https://openai.com/blog
+    search_aliases:
+      - OpenAI
+      - ChatGPT
+      - GPT-4
+      - GPT-5
+      - Sora
+    patterns:
+      - '\bOpenAI\b'
+      - '\bChatGPT\b'
+      - '\bGPT-?[3456](\.\d+)?\b'
+      - '\bo[13](-(mini|pro|preview))?\b'
+      - '\bSora\b'
+      - '\bDALL[·\-]?E\b'
+      - '\bCodex\b'
+      - '\bWhisper\b'
+
+  anthropic:
+    display_name: Anthropic
+    openrouter_prefix: anthropic/
+    fred_series: RAMPAIANTHROPIC
+    links:
+      blog: https://www.anthropic.com/news
+    search_aliases:
+      - Anthropic
+      - Claude
+      - Sonnet
+      - Opus
+      - Haiku
+    patterns:
+      - '\bAnthropic\b'
+      - '\bClaude\b'
+    patterns_require_ai_context:
+      - '\b(Sonnet|Opus|Haiku)\b'
+
+  google:
+    display_name: Google
+    openrouter_prefix: google/
+    fred_series: null  # Ramp series excludes Google, per SPEC §2.
+    links:
+      blog: https://blog.google/technology/google-deepmind/
+    search_aliases:
+      - Gemini
+      - Gemma
+      - DeepMind
+    patterns:
+      # Plain "Google" is not enough per SPEC §2; require a known AI product line.
+      - '\bGemini\b'
+      - '\bGemma\b'
+      - '\bDeepMind\b'
+      - '\bGoogle AI\b'
+      - '\bBard\b'
+
+  deepseek:
+    display_name: DeepSeek
+    openrouter_prefix: deepseek/
+    fred_series: null
+    links:
+      blog: https://www.deepseek.com/
+    search_aliases:
+      - DeepSeek
+    patterns:
+      - '\bDeepSeek\b'
+      - '\bDeepSeek[- ]?V\d\b'
+      - '\bDeepSeek[- ]?R\d\b'
+
+  xai:
+    display_name: xAI
+    openrouter_prefix: x-ai/
+    fred_series: RAMPAIXAI
+    links:
+      blog: https://x.ai/news
+    search_aliases:
+      - xAI
+      - Grok
+    patterns:
+      # Case-sensitive match of `Grok` filters out the verb "to grok".
+      - '\bxAI\b'
+      - '\bGrok\b'
